@@ -1,0 +1,9 @@
+{
+  "name": "the-opening-line",
+  "version": "1.0.0",
+  "description": "Trust-first LinkedIn connection questions generator",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  }
+}
